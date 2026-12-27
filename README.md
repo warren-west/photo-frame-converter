@@ -73,6 +73,26 @@ After changing `$MaxSide` or `$Quality`, delete the output folder before running
 - Converted copies don't keep metadata such as the date taken, location or camera details.
 - Colour profiles are not kept, so colours in some photos may look slightly different.
 
+## Demo
+To demonstrate how it works, you should:
+1. clone this repository or replicate this project structure as follows:
+```
+photo-frame-converter/
+├─ demo/
+│  ├─ large_2496x3744_(pexels-gezerasph-22679280).jpg
+│  ├─ small_640x960_(pexels-gezerasph-38811537).jpg
+├─ convert-photos.bat
+```
+2. Run the `convert-photos.bat` file.
+3. When the process has completed, there should be:
+    - A `frame_photos/demo` folder with and two .jpg files inside:
+        - large_2496x3744_(pexels-gezerasph-22679280).jpg with the new dimensions 1280x1920.
+        - small_640x960_(pexels-gezerasph-38811537).jpg with the same old dimensions.
+
+> **Image credits:**
+> 
+> *Credits to [Gezer Amorim](https://www.pexels.com/@512744140/) for the royalty free stock photos on [Pexels.com](https://www.pexels.com/@gezerasph/).*
+
 ## Author
 
 Created by **Warren West** ([@warren-west](https://github.com/your-github-username))
